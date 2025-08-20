@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: telegram-finance-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: TZ
+        value: America/Belem
+      # Adicione o TELEGRAM_TOKEN nas variáveis de ambiente do serviço (Dashboard)

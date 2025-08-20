@@ -1,0 +1,11 @@
+# ambientes e cache
+.venv/
+__pycache__/
+*.pyc
+# dotenv
+.env
+# banco local
+finance.db
+# IDE
+.vscode/
+.idea/
